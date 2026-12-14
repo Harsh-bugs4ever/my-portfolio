@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harsh Singh — Java Backend Developer</title>
+  <meta name="description" content="Harsh Singh — Java backend developer and Computer Science student in Mumbai, building production-style systems with Java, Spring Boot, FastAPI and React." />
+  <meta property="og:title" content="Harsh Singh — Java Backend Developer" />
+  <meta property="og:image" content="images/harsh.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ============ PORTRAIT BACKDROP (centre stage) ============ -->
+  <div class="scene-backdrop" id="scene" aria-hidden="true">
+    <div class="portrait">
+      <img src="images/harsh.jpg" alt="" class="portrait-img" fetchpriority="high" />
+      <canvas id="portraitCanvas"></canvas>
+    </div>
+    <div class="scene-vignette"></div>
+  </div>
+
+  <!-- ============ NAV (floating glass) ============ -->
+  <header class="nav" id="nav">
+    <a href="#top" class="brand">Harsh Singh</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#work" class="roll"><span>Work</span></a>
+      <a href="#about" class="roll"><span>About</span></a>
+      <a href="#stack" class="roll"><span>Stack</span></a>
+      <a href="#journey" class="roll"><span>Journey</span></a>
+    </nav>
+    <div class="nav-right">
+      <a href="#contact" class="nav-cta roll"><span>Let's talk</span> ↗</a>
+      <button class="menu-btn mono" id="menuBtn" aria-expanded="false">Menu</button>
+    </div>
+  </header>
+
+  <button class="motion-toggle mono" id="motionToggle" aria-pressed="false"><i class="live-dot"></i><span>Motion on</span></button>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero-lines" aria-hidden="true"></div>
+      <div class="hero-topline mono">
+        <span><i class="live-dot"></i> Backend. Full-stack. Open source.</span>
+        <span>Based in Mumbai · Building in public</span>
+      </div>
+
+      <div class="hero-side-note mono" aria-hidden="true">
+        <span>01 / Presence</span>
+        <span>Backend<br/>Architecture<br/>Open source</span>
+      </div>
+
+      <div class="hero-content" id="heroContent">
+        <span class="hero-kicker mono glitch">Software developer · CS student</span>
+        <h1 class="display hero-title">
+          <span class="line-mask"><span class="reveal-line">Harsh <em>Singh</em></span></span>
+        </h1>
+        <div class="hero-description">
+          <p>I build backend systems in Java &amp; Spring Boot:<br class="br-desk" /> clean APIs, solid architecture, tested code.</p>
+          <div class="hero-actions">
+            <a href="#work" class="pill-link roll"><span>Explore my work</span> ↓</a>
+            <a href="assets/Harsh_Singh_Resume.pdf" class="text-link roll" target="_blank" rel="noopener"><span>Read my resume</span> ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-bottom mono">
+        <a href="#about"><span class="scroll-line"></span> Scroll to discover ↓</a>
+        <span>Open to internships &amp; roles</span>
+      </div>
+    </section>
+
+    <!-- ============ PROOF STRIP ============ -->
+    <section class="proof-strip" aria-label="Highlights">
+      <div><strong data-count="6">0</strong><span class="plus">+</span><p>products built end to end</p></div>
+      <div><strong data-count="300">0</strong><span class="plus">+</span><p>automated tests in a single system</p></div>
+      <div><strong data-count="30">0</strong><span class="plus">+</span><p>public repositories on GitHub</p></div>
+      <a href="#work" class="mono">The work.<br/>The real-world impact. ↗</a>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee mono" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Java ✦ Spring Boot ✦ REST APIs ✦ FastAPI ✦ PostgreSQL ✦ Redis ✦ Docker ✦ React ✦ </span>
+        <span>Java ✦ Spring Boot ✦ REST APIs ✦ FastAPI ✦ PostgreSQL ✦ Redis ✦ Docker ✦ React ✦ </span>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <p class="label mono reveal"><span class="accent">01</span> / About me</p>
+      <h2 class="display reveal">I start with the backend. <em>The rest builds on it.</em></h2>
+      <div class="about-grid">
+        <div class="reveal">
+          <p class="lead">Third-year Computer Science student at Shree L.R. Tiwari College of Engineering, Mumbai.</p>
+          <p class="muted">I focus on the backend: REST APIs, layered service architecture, concurrency, security and automated testing. I've also shipped full-stack products with React, FastAPI, Redis and Docker. Outside of my own projects, I contribute to open source (SigNoz, Cognee, Coral) and build at hackathons.</p>
+          <a href="https://github.com/Harsh-bugs4ever" class="link roll" target="_blank" rel="noopener"><span>Find me on GitHub</span> ↗</a>
+        </div>
+        <div class="rotator reveal" aria-live="polite">
+          <div class="rotator-word display" id="rotWord">Backend first.</div>
+          <span class="mono muted" id="rotCount">01 / 03</span>
+        </div>
+      </div>
+
+      <!-- Perspective switcher -->
+      <div class="switcher reveal">
+        <span class="label mono"><span class="accent">02</span> / How I think</span>
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-persp="0">Build ↗</button>
+          <button class="tab" data-persp="1">Ship ↗</button>
+          <button class="tab" data-persp="2">Contribute ↗</button>
+        </div>
+        <h3 class="display persp-title" id="perspTitle">Design the system before the screen.</h3>
+        <p class="muted persp-text" id="perspText"></p>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="section" id="work">
+      <p class="label mono reveal"><span class="accent">02</span> / Selected work</p>
+      <h2 class="display reveal">Real problems. <em>Working software.</em></h2>
+
+      <div class="featured">
+        <article class="project reveal">
+          <div class="project-media"><a href="https://tripcraft-blue.vercel.app/" target="_blank" rel="noopener"><img src="images/tripcraft.jpg" alt="TripCraft home page: Less planning. More getting lost." loading="lazy" /></a></div>
+          <div class="project-body">
+            <span class="mono muted">01 · AI-assisted trip planner for India</span>
+            <span class="mono accent">Backend · Full-stack</span>
+            <h3 class="display"><a href="https://tripcraft-blue.vercel.app/" target="_blank" rel="noopener">TripCraft</a></h3>
+            <p class="muted">Creates 1–14 day itineraries that fit your budget and the weather, using live travel, weather and transit data. Runs on a versioned Spring Boot REST API with 13 endpoints across modular Planner, Discovery, Schedule and Budget services. Itineraries are generated as async jobs on a bounded thread pool, and guest sessions are signed with HMAC-SHA256.</p>
+            <div class="chips"><span>Java 17</span><span>Spring Boot</span><span>Spring MVC</span><span>JUnit</span><span>React</span><span>TypeScript</span><span>Docker</span></div>
+            <div class="links"><a href="https://tripcraft-blue.vercel.app/" class="link roll" target="_blank" rel="noopener"><span>Live demo</span> ↗</a><a href="https://github.com/Harsh-bugs4ever/tripcraft" class="link roll" target="_blank" rel="noopener"><span>Source code</span> ↗</a></div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-media"><a href="https://vesper2.netlify.app/" target="_blank" rel="noopener"><img src="images/vesper.jpg" alt="Vesper home page: One operating layer for the entire resort." loading="lazy" /></a></div>
+          <div class="project-body">
+            <span class="mono muted">02 · Smart resort operations platform</span>
+            <span class="mono accent">Architecture · AI</span>
+            <h3 class="display"><a href="https://vesper2.netlify.app/" target="_blank" rel="noopener">Vesper</a></h3>
+            <p class="muted">Connects guests, staff and management. A guest scans the room QR code, and the request becomes a staff task with an SLA timer and automatic inventory updates. Built as 12 bounded-context modules on FastAPI and PostgreSQL that talk over REST and a Redis event bus. Includes an AI action engine where people approve each recommendation, plus a RAG concierge. Covered by 300+ Pytest tests.</p>
+            <div class="chips"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Redis</span><span>Next.js</span><span>RAG</span><span>Docker</span></div>
+            <div class="links"><a href="https://vesper2.netlify.app/" class="link roll" target="_blank" rel="noopener"><span>Live demo</span> ↗</a><a href="https://github.com/Harsh-bugs4ever/Vesper" class="link roll" target="_blank" rel="noopener"><span>Source code</span> ↗</a></div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-media"><a href="https://studyos3.netlify.app/" target="_blank" rel="noopener"><img src="images/studyos.jpg" alt="Study OS home page: The Operating System for Stress-Free Learning." loading="lazy" /></a></div>
+          <div class="project-body">
+            <span class="mono muted">03 · Adaptive learning environment</span>
+            <span class="mono accent">EdTech · AI</span>
+            <h3 class="display"><a href="https://studyos3.netlify.app/" target="_blank" rel="noopener">Study OS</a></h3>
+            <p class="muted">A study companion that adapts to how you're feeling, not a fixed schedule. Students log their mood, energy and sleep. Study OS turns that into a readiness score and builds a daily checklist from it, using spaced repetition, an AI tutor (Saathi AI) and a Cognee knowledge graph. Streaks, XP and levels keep students coming back.</p>
+            <div class="chips"><span>AI tutor</span><span>Cognee</span><span>Knowledge graph</span><span>Spaced repetition</span></div>
+            <div class="links"><a href="https://studyos3.netlify.app/" class="link roll" target="_blank" rel="noopener"><span>Live demo</span> ↗</a><a href="https://github.com/Harsh-bugs4ever/StudyAI" class="link roll" target="_blank" rel="noopener"><span>Source code</span> ↗</a></div>
+          </div>
+        </article>
+      </div>
+
+      <p class="label mono reveal more-label">More things I've built</p>
+      <div class="small-grid">
+        <a href="https://github.com/Harsh-bugs4ever/AgentPulse" class="small-card reveal" target="_blank" rel="noopener">
+          <span class="mono muted">04 / AI observability</span>
+          <h4 class="display">Agent<em>Pulse</em></h4>
+          <p class="muted">Observability for AI agents, built on OpenTelemetry and SigNoz.</p>
+          <span class="arrow">↗</span>
+        </a>
+        <a href="https://github.com/Harsh-bugs4ever/Scrape_it" class="small-card reveal" target="_blank" rel="noopener">
+          <span class="mono muted">05 / Data platform</span>
+          <h4 class="display">Scrape<em>IT</em></h4>
+          <p class="muted">A product intelligence platform made of 4 services.</p>
+          <span class="arrow">↗</span>
+        </a>
+        <a href="https://github.com/Harsh-bugs4ever/Gitmind-AI" class="small-card reveal" target="_blank" rel="noopener">
+          <span class="mono muted">06 / Developer tools</span>
+          <h4 class="display">GitMind <em>AI</em></h4>
+          <p class="muted">Repository insights for open-source maintainers.</p>
+          <span class="arrow">↗</span>
+        </a>
+      </div>
+      <div class="pills reveal">
+        <a href="https://github.com/Harsh-bugs4ever?tab=repositories" class="pill" target="_blank" rel="noopener">All repositories ↗</a>
+        <a href="assets/Harsh_Singh_Resume.pdf" class="pill" target="_blank" rel="noopener">Resume ↗</a>
+        <a href="https://www.linkedin.com/in/harsh-singh-241271262" class="pill" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </section>
+
+    <!-- ============ STACK ============ -->
+    <section class="section" id="stack">
+      <p class="label mono reveal"><span class="accent">03</span> / How I work</p>
+      <h2 class="display reveal">From a blank repo <em>to production.</em></h2>
+      <ol class="steps">
+        <li class="reveal"><span class="mono accent">01</span><h4>Model the problem</h4><p class="muted">Define the domains, the boundaries and the data before writing a single endpoint.</p></li>
+        <li class="reveal"><span class="mono accent">02</span><h4>Design the API</h4><p class="muted">Versioned REST contracts, layered services and error handling in one place.</p></li>
+        <li class="reveal"><span class="mono accent">03</span><h4>Test, containerise, ship</h4><p class="muted">Integration tests, Docker and CI/CD, so every release can be repeated.</p></li>
+      </ol>
+      <div class="panels">
+        <div class="panel reveal">
+          <span class="mono muted">Core</span>
+          <h3 class="display">Engineer <em>the core.</em></h3>
+          <div class="chips"><span>Java</span><span>Spring Boot</span><span>Spring MVC</span><span>Spring Data JPA</span><span>Hibernate</span><span>JDBC</span><span>IoC · DI · AOP</span><span>Python</span></div>
+        </div>
+        <div class="panel reveal">
+          <span class="mono muted">Data &amp; APIs</span>
+          <h3 class="display">Shape <em>the data.</em></h3>
+          <div class="chips"><span>REST APIs</span><span>FastAPI</span><span>Microservices</span><span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span><span>SQL</span></div>
+        </div>
+        <div class="panel reveal">
+          <span class="mono muted">Ship &amp; scale</span>
+          <h3 class="display">Ship it <em>reliably.</em></h3>
+          <div class="chips"><span>Docker</span><span>Jenkins CI/CD</span><span>AWS (EC2, S3, RDS)</span><span>Maven</span><span>JUnit</span><span>Postman</span><span>Git</span></div>
+        </div>
+        <div class="panel reveal">
+          <span class="mono muted">Interface</span>
+          <h3 class="display">Make it <em>usable.</em></h3>
+          <div class="chips"><span>React</span><span>Next.js</span><span>TypeScript</span><span>HTML</span><span>CSS</span></div>
+        </div>
+        <div class="panel reveal">
+          <span class="mono muted">AI</span>
+          <h3 class="display">Add AI, <em>with guardrails.</em></h3>
+          <div class="chips"><span>Agent integration</span><span>LangChain4j</span><span>RAG</span><span>Guardrails</span><span>Zod</span></div>
+        </div>
+        <div class="panel reveal">
+          <span class="mono muted">Observability</span>
+          <h3 class="display">See what's <em>running.</em></h3>
+          <div class="chips"><span>OpenTelemetry</span><span>SigNoz</span><span>Render</span><span>Vercel</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ IMPACT ============ -->
+    <section class="section impact" id="impact">
+      <p class="label mono reveal"><span class="accent">04</span> / By the numbers</p>
+      <h2 class="display reveal">Features get demos. <em>Tests get trust.</em></h2>
+      <div class="impact-grid">
+        <div class="impact-stat reveal"><strong data-count="300" data-suffix="+">0</strong><span>Pytest tests behind Vesper</span></div>
+        <div class="impact-stat reveal"><strong data-count="12">0</strong><span>Bounded-context modules in one system</span></div>
+        <div class="impact-stat reveal"><strong data-count="3">0</strong><span>Open-source projects contributed to</span></div>
+      </div>
+      <blockquote class="quote reveal">
+        <span class="mono muted">What ties it together</span>
+        <p class="display">Clear boundaries.<br/>Predictable behaviour.<br/><em>Software you can trust.</em></p>
+      </blockquote>
+    </section>
+
+    <!-- ============ OPEN SOURCE ============ -->
+    <section class="section" id="opensource">
+      <p class="label mono reveal"><span class="accent">05</span> / Open source &amp; hackathons</p>
+      <h2 class="display reveal">Learning out loud. <em>Shipping in public.</em></h2>
+      <div class="small-grid">
+        <a href="https://github.com/SigNoz/signoz" class="small-card reveal" target="_blank" rel="noopener">
+          <span class="mono muted">Contributor</span><h4 class="display">SigNoz</h4>
+          <p class="muted">Open-source observability platform.</p><span class="arrow">↗</span>
+        </a>
+        <a href="https://github.com/topoteretes/cognee" class="small-card reveal" target="_blank" rel="noopener">
+          <span class="mono muted">Contributor · @topoteretes</span><h4 class="display">Cognee</h4>
+          <p class="muted">Memory layer for AI agents.</p><span class="arrow">↗</span>
+        </a>
+        <a href="https://github.com/withcoral/coral" class="small-card reveal" target="_blank" rel="noopener">
+          <span class="mono muted">Contributor · @withcoral</span><h4 class="display">Coral</h4>
+          <p class="muted">Open-source AI agent tooling.</p><span class="arrow">↗</span>
+        </a>
+      </div>
+      <div class="timeline hackathons">
+        <div class="milestone reveal"><span class="mono accent">Hackathon</span><div><h4>SigNoz × WeMakeDevs Agents Hackathon</h4><p class="muted">AI &amp; agent observability track.</p></div></div>
+        <div class="milestone reveal"><span class="mono accent">Hackathon</span><div><h4>Bright Data "Into the Scrape-Verse"</h4><p class="muted">Web data and scraping track.</p></div></div>
+      </div>
+    </section>
+
+    <!-- ============ JOURNEY ============ -->
+    <section class="section" id="journey">
+      <p class="label mono reveal"><span class="accent">06</span> / The journey so far</p>
+      <h2 class="display reveal">Fixed systems first. <em>Now I build them.</em></h2>
+      <div class="timeline">
+        <div class="milestone reveal"><span class="mono accent">2020 – 2023</span><div><h4>Bachelor of Science</h4><p class="muted">Prof. Rajju Bhaiya University.</p></div></div>
+        <div class="milestone reveal"><span class="mono accent">2024</span><div><h4>IT Support Executive, Teleperformance</h4><p class="muted">Fixed hardware, software and network issues for end users. Documented repeatable fixes so common issues were solved on first contact.</p></div></div>
+        <div class="milestone reveal"><span class="mono accent">Today</span><div><h4>B.Tech CSE, Shree L.R. Tiwari College of Engineering</h4><p class="muted">Third year. Building backend systems in Java and Spring Boot and contributing to open source. Coursework includes DSA, OOP, operating systems, networks, DBMS and software engineering.</p></div></div>
+        <div class="milestone reveal"><span class="mono accent">Next</span><div><h4>Backend engineering roles</h4><p class="muted">Looking for internships and roles where I can work on real systems at scale. Graduating 2028.</p></div></div>
+      </div>
+    </section>
+
+    <!-- ============ SOCIAL ============ -->
+    <section class="section social">
+      <p class="label mono reveal">Let's keep talking</p>
+      <div class="social-grid">
+        <a href="https://github.com/Harsh-bugs4ever" class="social-card reveal" target="_blank" rel="noopener">
+          <span class="mono muted">GitHub</span><h3 class="display">@Harsh-bugs4ever</h3><span class="arrow">↗</span>
+        </a>
+        <a href="https://www.linkedin.com/in/harsh-singh-241271262" class="social-card reveal" target="_blank" rel="noopener">
+          <span class="mono muted">LinkedIn</span><h3 class="display">Harsh Singh</h3><span class="arrow">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <p class="label mono reveal"><span class="accent">07</span> / What's next</p>
+      <p class="mono muted reveal">Open to internships, roles and collaborations</p>
+      <h2 class="display contact-title reveal">Have an idea? <em>Let's build it.</em></h2>
+      <div class="hero-ctas reveal">
+        <a href="mailto:harshsinghathena@gmail.com" class="btn btn-solid roll"><span>Email me</span></a>
+        <a href="assets/Harsh_Singh_Resume.pdf" class="btn btn-ghost roll" download><span>Download resume</span></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <a href="#top" class="display footer-name">Harsh Singh.</a>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/harsh-singh-241271262" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/Harsh-bugs4ever" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:harshsinghathena@gmail.com">Email</a>
+      <a href="assets/Harsh_Singh_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+    <div class="footer-bottom mono muted">
+      <span>© <span id="year"></span> Harsh Singh</span>
+      <span>Designed &amp; built with care</span>
+      <span>Mumbai, India</span>
+    </div>
+  </footer>
+
+  <script src="portrait-points.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
